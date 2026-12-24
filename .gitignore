@@ -1,0 +1,58 @@
+# ---------------------------------------------------------------------------
+# Public release — Bayesian Heterogeneous Transfer Learning (previous paper).
+# Files kept OUT of version control.
+# ---------------------------------------------------------------------------
+
+# HPC / cluster extrapolation scripts (hard-coded internal cluster paths) — not distributed.
+python_files/Extrapolation_files/
+
+# Claude Code working notes (not part of the documentation).
+CLAUDE.md
+
+# Confidential source-posterior figure.
+Plots_save/
+
+# Regenerable run outputs (produced by the notebooks).
+Results_simulated_data/
+CSV_files_results/
+Final_results_csv_files/
+Saved_kinetic_params/
+
+# Solver build logs (contain local build paths); the Fortran sources and the
+# compiled module in hdn_solver_build/ are kept.
+hdn_solver_build/build_out.txt
+hdn_solver_build/build_err.txt
+
+# ---------------------------------------------------------------------------
+# Python / Jupyter
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+# ...but keep the compiled LSODE solver module (the *.py[cod] rule above also
+# matches *.pyd, which is exactly the solver we want to ship).
+!hdn_solver_build/*.pyd
+.ipynb_checkpoints/
+.virtual_documents/
+.venv/
+venv/
+env/
+
+# Logs / databases / model checkpoints / run pickles
+*.log
+*.db
+*.pt
+*.pth
+*.dill
+*.pickle
+
+# Ignore stray pickles EXCEPT the literature-parameters deliverable.
+*.pkl
+!kinetic_parameters_literature.pkl
+
+# ---------------------------------------------------------------------------
+# OS / editor
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

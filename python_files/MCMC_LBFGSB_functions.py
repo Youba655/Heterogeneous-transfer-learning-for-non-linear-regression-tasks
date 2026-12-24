@@ -1,3 +1,4 @@
+# Author: Youba Abed
 """
 ================================================================================
 MCMC_LBFGSB_functions.py  --  Bayesian HTL (HBTL) + L-BFGS-B baselines

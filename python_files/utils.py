@@ -1,3 +1,4 @@
+# Author: Youba Abed
 import pandas as pd
 import numpy as np
 import kennard_stone as ks
